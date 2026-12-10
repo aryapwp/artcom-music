@@ -2,6 +2,21 @@
 
 return [
     [
+        'slug' => 'Pressemitteilung_Uta Bresan_Artcom',
+        'category' => 'Signing News',
+        'date' => '01.12.2026',
+        'time' => '09:30',
+        'title' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
+        'subtitle' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
+        'image' => 'images/news/Uta-Bresan-signing.jpeg',
+        'pdf' => 'files/news/Pressemitteilung-Uta-Bresan-Artcom.pdf',
+        'caption' => 'v.l. Florian Mollitor (Senior A&R & Product Manager), Uta Bresan ,  Kathleen Herrmann (Consulting Music, Head of Video Production & TV Marketing), Felix Kahlbaum (Director A&R)',
+        'excerpt' => 'Musikalisch dürfen sich ihre Fans auf Neues freuen: Am 15. Januar 2027 veröffentlicht Uta Bresan ihre neue Single.',
+        'body' => [
+            'Mit Uta Bresan begrüßt die Artcom Music Group eine Künstlerin, die seit vielen Jahren zu den bekanntesten Gesichtern der deutschen Unterhaltungsbranche gehört. Als Sängerin und Moderatorin hat sie sich über Jahrzehnte hinweg eine außergewöhnliche Popularität aufgebaut und begeistert ihr Publikum mit Natürlichkeit, Professionalität und einer großen Leidenschaft für Musik. Auch als Moderatorin hat sich die Dresdnerin einen Namen gemacht. Über 30 Jahre „Tierisch, tierisch“ und zwei Jahrzehnte „Musik für Sie“ machten sie zu einem der bekanntesten Gesichter des MDR. Ihre natürliche Art und ihre Begeisterung für die Musik zeichnen sie dabei ebenso aus wie ihre enge Verbundenheit mit ihren Fans. Zuletzt war Uta Bresan auch im großen Samstagabendprogramm zu erleben: Am 28. November 2026 war sie zu Gast bei Florian Silbereisen im „Adventsfest der 100.000 Lichter“ und präsentierte dort ihren neuen Titel „Leise rieselt der Schnee“. Mit der Artcom Music Group gewinnt Uta Bresan einen neuen Partner für ihre kommenden musikalischen Projekte. Gemeinsam blickt man voller Vorfreude auf die weitere Zusammenarbeit und zukünftige Veröffentlichungen. Uta Bresan: „Ich liebe es, mit meiner Musik die Herzen der Menschen zu erreichen und ihnen ein Stück Lebensfreude mitzugeben. Für mich ist es wichtig, Menschen an meiner Seite zu wissen, die diese Begeisterung teilen und mit denen ich meine musikalischen Ideen umsetzen kann. Bei der Artcom Music Group habe ich genau dieses Gefühl und freue mich sehr auf die kommende Zeit.“ Felix Kahlbaum (Director A&R): „Uta besitzt eine wunderbare Natürlichkeit, die ich persönlich sehr schätze. Sie ist eine vielseitige Künstlerin mit einem besonderen Gespür für Musik und Emotionen. Für uns ist es eine große Freude, künftig gemeinsam mit ihr an neuen musikalischen Projekten zu arbeiten und unsere Ideen zusammenzubringen.“ Musikalisch dürfen sich ihre Fans auf Neues freuen: Am 15. Januar 2027 veröffentlicht Uta Bresan ihre neue Single. Damit startet sie mit frischen musikalischen Impulsen ins neue Jahr und gibt einen ersten Ausblick auf die kommenden gemeinsamen Projekte mit der Artcom Music Group.'
+        ],
+    ],
+    [
         'slug' => 'die-calimeros-unterschreiben-bei-der-artcom-music-group',
         'category' => 'Signing News',
         'date' => '24.11.2026',
@@ -191,19 +206,5 @@ return [
             
         ],
     ],
-    [
-        'slug' => 'Pressemitteilung_Uta Bresan_Artcom',
-        'category' => 'Signing News',
-        'date' => '01.12.2026',
-        'time' => '10.00',
-        'title' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
-        'subtitle' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
-        'image' => 'images/news/Uta-Bresan-signing.jpeg',
-        'pdf' => 'files/news/Pressemitteilung-Uta-Bresan-Artcom.pdf',
-        'caption' => 'v.l. Florian Mollitor (Senior A&R & Product Manager), Uta Bresan ,  Kathleen Herrmann (Consulting Music, Head of Video Production & TV Marketing), Felix Kahlbaum (Director A&R)',
-        'excerpt' => 'Musikalisch dürfen sich ihre Fans auf Neues freuen: Am 15. Januar 2027 veröffentlicht Uta Bresan ihre neue Single.',
-        'body' => [
-            'Mit Uta Bresan begrüßt die Artcom Music Group eine Künstlerin, die seit vielen Jahren zu den bekanntesten Gesichtern der deutschen Unterhaltungsbranche gehört. Als Sängerin und Moderatorin hat sie sich über Jahrzehnte hinweg eine außergewöhnliche Popularität aufgebaut und begeistert ihr Publikum mit Natürlichkeit, Professionalität und einer großen Leidenschaft für Musik. Auch als Moderatorin hat sich die Dresdnerin einen Namen gemacht. Über 30 Jahre „Tierisch, tierisch“ und zwei Jahrzehnte „Musik für Sie“ machten sie zu einem der bekanntesten Gesichter des MDR. Ihre natürliche Art und ihre Begeisterung für die Musik zeichnen sie dabei ebenso aus wie ihre enge Verbundenheit mit ihren Fans. Zuletzt war Uta Bresan auch im großen Samstagabendprogramm zu erleben: Am 28. November 2026 war sie zu Gast bei Florian Silbereisen im „Adventsfest der 100.000 Lichter“ und präsentierte dort ihren neuen Titel „Leise rieselt der Schnee“. Mit der Artcom Music Group gewinnt Uta Bresan einen neuen Partner für ihre kommenden musikalischen Projekte. Gemeinsam blickt man voller Vorfreude auf die weitere Zusammenarbeit und zukünftige Veröffentlichungen. Uta Bresan: „Ich liebe es, mit meiner Musik die Herzen der Menschen zu erreichen und ihnen ein Stück Lebensfreude mitzugeben. Für mich ist es wichtig, Menschen an meiner Seite zu wissen, die diese Begeisterung teilen und mit denen ich meine musikalischen Ideen umsetzen kann. Bei der Artcom Music Group habe ich genau dieses Gefühl und freue mich sehr auf die kommende Zeit.“ Felix Kahlbaum (Director A&R): „Uta besitzt eine wunderbare Natürlichkeit, die ich persönlich sehr schätze. Sie ist eine vielseitige Künstlerin mit einem besonderen Gespür für Musik und Emotionen. Für uns ist es eine große Freude, künftig gemeinsam mit ihr an neuen musikalischen Projekten zu arbeiten und unsere Ideen zusammenzubringen.“ Musikalisch dürfen sich ihre Fans auf Neues freuen: Am 15. Januar 2027 veröffentlicht Uta Bresan ihre neue Single. Damit startet sie mit frischen musikalischen Impulsen ins neue Jahr und gibt einen ersten Ausblick auf die kommenden gemeinsamen Projekte mit der Artcom Music Group.'
-        ],
-    ],
+    
 ];
