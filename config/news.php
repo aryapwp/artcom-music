@@ -194,7 +194,7 @@ return [
     [
         'slug' => 'Pressemitteilung_Uta Bresan_Artcom',
         'category' => 'Signing News',
-        'date' => '12.01.2026',
+        'date' => '01.12.2026',
         'time' => '10.00',
         'title' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
         'subtitle' => 'Artcom Music Group gewinnt Uta Bresan als neue Künstlerin',
